@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAILWAYS</title>
+    <link rel="stylesheet" href="mainStyles.css">
+</head>
+<body>
+    <!-- Main Menu -->
+    <div class="menu" id="menu">
+        <h1><img src="photos/title.png" alt="Railways Logo" class="railways-logo"></h1>
+        <div class="input-container">
+            <input type="text" id="player-name" placeholder="Who are you?">
+        </div>
+        <div class="difficulty-container">
+            <h2>Set the Difficulty!</h2>
+            <button class="difficulty-btn" id = 'Easy'>Easy</button>
+            <button class="difficulty-btn" id = 'Hard'>Hard</button>
+        </div>
+        <div class="menu-buttons">
+            <button id="rules-btn">Rules</button>
+            <button id="start-game-btn" disabled>Start Game</button>
+        </div>
+    </div>
+
+    <!-- Rules pop-up -->
+    <div class="popup" id="rules-popup" style="display: none;">
+        <div class="popup-content">
+            <h2>Game Rules</h2>
+            <p>The game is played on a square grid of various sizes, where the goal is to create a continuous circular railway line that reaches every place where the train can travel.</p>
+            <button id="close-rules-btn">Close</button>
+        </div>
+    </div>
+
+    <div id="game-screen" class="game-screen" style="display: none;">
+        <!-- Left side: player info and timer -->
+        <div class="game-info">
+            <h2 id="player-name-display"></h2>
+            <div class="timer">
+                <span>Time Elapsed:</span>
+                <span id="timer-display">00:00</span>
+            </div>
+        </div>
+        
+        <!-- Right side: game map/grid -->
+        <div class="game-map">
+            <div id="game-grid" class="game-grid"></div>
+        </div>
+    </div>
+    <script src="mainScript.js"></script>
+</body>
+
+
+
+
+</html>
